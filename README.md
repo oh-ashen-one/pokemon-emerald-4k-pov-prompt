@@ -2,7 +2,9 @@
 
 the exact prompt we gave gemini neon to build a 30s native-4k vertical (2160×3840, 30 fps) first-person pov walk through the 5 most memorable towns of pokémon emerald, 6 seconds each: littleroot town, slateport city, fortree city, lilycove city and sootopolis city, each one imagined as a photoreal real place. it's built 100% in blender python (cycles), with no ai video and no downloaded models or textures, and every frame is rendered on google colab gpus.
 
-preview coming. the render is running now, and i'll add frames and the final film here once it's done.
+![slateport city, frame from the final 4k film](assets/preview.jpg)
+
+![the five towns: littleroot, slateport, fortree, lilycove, sootopolis](assets/towns.jpg)
 
 this is not ai video. every frame is a real blender render from code the agent writes.
 
@@ -36,7 +38,8 @@ private machine paths and setup details from our run were swapped for generic pl
 ## what's in this repo
 
 - `PROMPT.md` — the prompt
-- preview image coming once the render finishes
+- `assets/preview.jpg` — a frame from the final film
+- `assets/towns.jpg` — one frame from each of the five towns
 
 ## about me
 
